@@ -1,0 +1,23 @@
+/* Body styling with background color */
+body {
+    background-color: #f8f9fa; /* Background color exploration [cite: 53] */
+    font-family: Arial, sans-serif;
+}
+
+/* Custom card styling using class selector [cite: 51] */
+.card {
+    border-radius: 10px;
+    border: 1px solid #ddd; /* Border usage [cite: 45] */
+    padding: 1.5rem; /* Padding usage [cite: 47] */
+}
+
+/* Margin and Padding adjustments [cite: 46, 47] */
+header h1 {
+    margin: 0;
+    padding: 10px;
+}
+
+/* ID Selector example [cite: 52] */
+#male {
+    cursor: pointer;
+}
